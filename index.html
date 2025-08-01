@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EnzoFlix</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <div class="container header-conteudo">
+      <span class="logo" aria-label="Logotipo EnzoFlix com emoji de claquete">🎬 EnzoFlix</span>
+      <button class="btn-tema" id="toggle-tema">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="chamada">
+      <div class="container chamada-conteudo">
+        <div class="chamada-texto">
+          <h1>✨ ATRAVÉS DO ARANHAVERSO</h1>
+          <p>#homem-aranha</p>
+        </div>
+        <div class="chamada-video">
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/gt_fAE1Eg2Q?si=EEv-tsY_b1B2OwKE"
+            title="Trailer de Homem-Aranha: Através do Aranhaverso" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="categoria">
+      <div class="container">
+        <h2>🎞️ Filmes e séries em destaque</h2>
+        <div class="categoria-videos">
+          <a href="https://www.youtube.com/watch?v=cs15QqG6Gjc" target="_blank">
+            <img src="https://img.youtube.com/vi/cs15QqG6Gjc/maxresdefault.jpg" alt="Animações Oscar" loading="lazy" />
+          </a>
+          <a href="https://www.youtube.com/watch?v=nCmIwcycUJ8" target="_blank">
+            <img src="https://img.youtube.com/vi/nCmIwcycUJ8/maxresdefault.jpg" alt="Top Netflix" loading="lazy" />
+          </a>
+          <a href="https://www.youtube.com/watch?v=FvRmEapoHRc" target="_blank">
+            <img src="https://img.youtube.com/vi/FvRmEapoHRc/maxresdefault.jpg" alt="Mario Bros" loading="lazy" />
+          </a>
+          <a href="https://www.youtube.com/watch?v=Ipkw_hWW-Hw" target="_blank">
+            <img src="https://img.youtube.com/vi/Ipkw_hWW-Hw/maxresdefault.jpg" alt="Spider-Verse Análise" loading="lazy" />
+          </a>
+          <a href="https://www.youtube.com/watch?v=d4DzMNGoyis" target="_blank">
+            <img src="https://img.youtube.com/vi/d4DzMNGoyis/maxresdefault.jpg" alt="Animações infância" loading="lazy" />
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Feito com 💙 por Enzo </p>
+    </div>
+  </footer>
+
+  <script>
+    const toggleBtn = document.getElementById("toggle-tema");
+    toggleBtn.addEventListener("click", () => {
+      document.body.classList.toggle("modo-claro");
+      toggleBtn.textContent = document.body.classList.contains("modo-claro") ? "☀️" : "🌙";
+    });
+  </script>
+
+</body>
+</html>

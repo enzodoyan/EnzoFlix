@@ -1,0 +1,251 @@
+/* Reset e base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Chakra Petch', sans-serif;
+  background: #000;
+  color: #fff;
+  padding-top: 80px;
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* HEADER */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #000;
+  border-bottom: 2px solid #00bfff;
+  padding: 20px 0;
+  z-index: 999;
+  box-shadow: 0 4px 20px rgba(0, 191, 255, 0.3);
+}
+
+.header-conteudo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  color: #00bfff;
+  font-size: 32px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  user-select: none;
+}
+
+.btn-tema {
+  background: none;
+  border: none;
+  color: #00bfff;
+  font-size: 24px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.btn-tema:hover {
+  transform: scale(1.2);
+}
+
+/* CHAMADA */
+.chamada {
+  background: linear-gradient(120deg, #cfa2f7, #7a60d1);
+  padding: 80px 0;
+  text-align: center;
+  animation: fadeIn 1.5s ease-in;
+}
+
+.chamada-conteudo {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+.chamada-texto h1 {
+  font-size: 42px;
+  color: #000;
+  text-shadow: 2px 2px 4px #fff;
+  animation: slideUp 1s ease;
+}
+
+.chamada-texto p {
+  font-size: 20px;
+  color: #222;
+  margin-top: 10px;
+}
+
+.chamada-video iframe {
+  max-width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 0 24px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease;
+}
+
+.chamada-video iframe:hover {
+  transform: scale(1.02);
+}
+
+/* CATEGORIA */
+.categoria {
+  padding: 60px 0;
+  background: #000;
+}
+
+.categoria h2 {
+  font-size: 28px;
+  color: #00bfff;
+  margin-bottom: 25px;
+  text-align: left;
+}
+
+.categoria-videos {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 12px;
+  scroll-padding-left: 20px;
+}
+
+.categoria-videos::-webkit-scrollbar {
+  height: 8px;
+}
+
+.categoria-videos::-webkit-scrollbar-thumb {
+  background: #00bfff;
+  border-radius: 4px;
+}
+
+.categoria-videos a {
+  scroll-snap-align: start;
+  flex-shrink: 0;
+}
+
+.categoria-videos img {
+  height: 190px;
+  border-radius: 14px;
+  transition: all 0.4s ease;
+  opacity: 0.85;
+  box-shadow: 0 0 12px #00bfff55;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.categoria-videos img:hover {
+  opacity: 1;
+  transform: scale(1.08) rotate(-0.5deg);
+  box-shadow: 0 0 20px #00ffcc;
+  border-color: #00ffcc;
+}
+
+/* FOOTER */
+footer {
+  background: #111;
+  padding: 30px 0;
+  text-align: center;
+  border-top: 1px solid #333;
+}
+
+footer p {
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  .chamada-conteudo {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .chamada-texto h1 {
+    font-size: 30px;
+  }
+
+  .categoria-videos img {
+    height: 150px;
+  }
+
+  .logo {
+    font-size: 26px;
+  }
+}
+
+/* ANIMAÇÕES */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* MODO CLARO */
+body.modo-claro {
+  background: #f9f9f9;
+  color: #111;
+}
+
+body.modo-claro header {
+  background: #fff;
+  border-bottom: 2px solid #0077ff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+body.modo-claro .logo {
+  color: #0077ff;
+}
+
+body.modo-claro .categoria {
+  background: #f1f1f1;
+}
+
+body.modo-claro .categoria h2 {
+  color: #0077ff;
+}
+
+body.modo-claro .categoria-videos img {
+  box-shadow: 0 0 12px #0077ff55;
+}
+
+body.modo-claro .categoria-videos img:hover {
+  box-shadow: 0 0 20px #00bbff;
+  border-color: #00bbff;
+}
+
+body.modo-claro footer {
+  background: #fff;
+  color: #444;
+  border-top: 1px solid #ccc;
+}
